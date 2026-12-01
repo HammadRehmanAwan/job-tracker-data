@@ -5,7 +5,7 @@
  "linkedin": 384,
  "bounced_emails": 23,
  "confirmations": 2747,
- "rejections": 909,
+ "rejections": 910,
  "positives": [
   {
    "company": "Curation",
@@ -33399,7 +33399,7 @@
    "link": ""
   }
  ],
- "email_stats_updated": "2026-12-01T20:45:28.211457+00:00",
- "updated": "2026-12-01T20:45:29+00:00",
- "updated_at": "2026-12-01T20:45:30+00:00"
+ "email_stats_updated": "2026-12-01T20:57:53.464277+00:00",
+ "updated": "2026-12-01T20:57:55+00:00",
+ "updated_at": "2026-12-01T20:57:55+00:00"
 }
