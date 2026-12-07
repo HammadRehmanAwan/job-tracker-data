@@ -5,7 +5,7 @@
  "linkedin": 384,
  "bounced_emails": 23,
  "confirmations": 2747,
- "rejections": 939,
+ "rejections": 940,
  "positives": [
   {
    "company": "Curation",
@@ -424,11 +424,31 @@
    "starred": true,
    "priority": "top",
    "key": "ntu-teamkinetic-ktp"
+  },
+  {
+   "company": "Deakin University PhD (Human-Centric Agentic AI for Emergency Decision Support, REACH with Fire Rescue Victoria)",
+   "note": "Shortlisted and invited to an online Microsoft Teams interview (15-20 min) by Dr Bahareh Nakisa (bahar.nakisa@deakin.edu.au), email 7 Dec 2026. Reply to confirm continued interest and give availability between 9 and 10 December, with time zone (UK); the Teams invite follows. Prepare: academic/research background, Unity development projects and own contributions (have examples to share), agentic AI and reasoning experience, motivation for the PhD.",
+   "status": "remaining",
+   "action": "",
+   "due": "",
+   "done_on": "",
+   "starred": false,
+   "priority": ""
+  },
+  {
+   "company": "WORK-SELF (Founding Engineer - Implementation Specialist)",
+   "note": "CEO Wolf Magdelinic (wolf.magdelinic@work-self.com) replied 6 Dec 2026 after the 27 Nov n8n working session: he is finishing the last conversations and will come back with a decision on next steps by Wednesday 9 December. No action needed until then.",
+   "status": "remaining",
+   "action": "",
+   "due": "",
+   "done_on": "",
+   "starred": false,
+   "priority": ""
   }
  ],
- "positive_count": 38,
+ "positive_count": 40,
  "positives_done": 27,
- "positives_remaining": 10,
+ "positives_remaining": 12,
  "positives_expired": 1,
  "positives_declined": 0,
  "by_day": [
@@ -33399,7 +33419,7 @@
    "link": ""
   }
  ],
- "email_stats_updated": "2026-12-07T15:03:52.263245+00:00",
- "updated": "2026-12-07T15:03:54+00:00",
- "updated_at": "2026-12-07T15:03:54+00:00"
+ "email_stats_updated": "2026-12-07T15:20:46.834341+00:00",
+ "updated": "2026-12-07T15:20:50+00:00",
+ "updated_at": "2026-12-07T15:20:50+00:00"
 }
