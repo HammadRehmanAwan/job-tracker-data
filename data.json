@@ -444,11 +444,22 @@
    "done_on": "",
    "starred": false,
    "priority": ""
+  },
+  {
+   "company": "CFO Insights (United Media) \u2013 AI growth team",
+   "note": "Sebastian Tollak (sebastian.tollak@pe-insights.com) invited Hammad on 8 Dec 2026 01:55 UK to take a FirstMind personality assessment (20\u201340 min), the first step for the AI growth team. Process: FirstMind, 30-min reasoning test, a case, then a call with Sebastian and possibly the founder. Link: https://ourgroup.firstmind.com/public/e0c77328-e960-436f-af0e-2e1e3d8d6e1c (personal, expires 48h).",
+   "status": "remaining",
+   "action": "Take the FirstMind personality assessment (20\u201340 min) using hammadrehman454@gmail.com before the link expires ~2am UK Thu 10 Dec.",
+   "due": "2026-12-10T01:55:00+00:00",
+   "done_on": "",
+   "starred": true,
+   "priority": "top",
+   "key": "cfo-insights-ai-growth"
   }
  ],
- "positive_count": 40,
+ "positive_count": 41,
  "positives_done": 27,
- "positives_remaining": 12,
+ "positives_remaining": 13,
  "positives_expired": 1,
  "positives_declined": 0,
  "by_day": [
@@ -33420,6 +33431,6 @@
   }
  ],
  "email_stats_updated": "2026-12-08T05:32:27.367110+00:00",
- "updated": "2026-12-08T05:32:29+00:00",
- "updated_at": "2026-12-08T05:32:29+00:00"
+ "updated": "2026-12-08T05:33:27+00:00",
+ "updated_at": "2026-12-08T05:33:27+00:00"
 }
