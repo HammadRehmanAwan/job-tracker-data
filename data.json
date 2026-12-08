@@ -1,6 +1,6 @@
 {
- "total": 4060,
- "portal": 3118,
+ "total": 4070,
+ "portal": 3128,
  "email": 558,
  "linkedin": 384,
  "bounced_emails": 23,
@@ -624,9 +624,95 @@
    "portal": 1,
    "email": 0,
    "linkedin": 0
+  },
+  {
+   "date": "2026-12-08",
+   "portal": 10,
+   "email": 0,
+   "linkedin": 0
   }
  ],
  "recent": [
+  {
+   "company": "Snowflake",
+   "role": "Solution Engineer - FSI Emerging Enterprise",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/snowflake/6877b410-c32b-4a89-b6ee-2807040c280d"
+  },
+  {
+   "company": "Harvey",
+   "role": "Technical CX Specialist, EMEA",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/harvey/cbb288f0-8eb6-44dd-a8d7-2b5de901e101"
+  },
+  {
+   "company": "GitLab",
+   "role": "Data Scientist, Enterprise Analytics",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002"
+  },
+  {
+   "company": "Stripe",
+   "role": "Full Stack Engineer, Money Movement",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/stripe/jobs/8226261"
+  },
+  {
+   "company": "Figma",
+   "role": "Solutions Consultant, SMB (London, United Kingdom)",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/figma/jobs/6236341004"
+  },
+  {
+   "company": "Monzo",
+   "role": "TechOps Platform Specialist",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/monzo/jobs/8260843"
+  },
+  {
+   "company": "Okta",
+   "role": "Solutions Engineer, Auth0",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/okta/jobs/8446246"
+  },
+  {
+   "company": "Supabase",
+   "role": "Database Support Engineer (EMEA)",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96"
+  },
+  {
+   "company": "Faculty",
+   "role": "Data Engineer",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a"
+  },
+  {
+   "company": "Vercel",
+   "role": "Forward-Deployed Engineer",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/vercel/jobs/5778418004"
+  },
   {
    "company": "Aon",
    "role": "Graduate Programme 2027 - Catastrophe Modelling",
@@ -866,86 +952,6 @@
    "type": "portal",
    "status": "submitted",
    "link": "https://www.reed.co.uk/jobs/junior-ai-platform-tooling-engineer/57610707"
-  },
-  {
-   "company": "Gotpeople",
-   "role": "2nd Line Support Analyst",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/2nd-line-support-analyst/57610791"
-  },
-  {
-   "company": "Adecco ",
-   "role": "3rd Line IT Support Technician- Production sector Preston",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/3rd-line-it-support-technician-production-sector-preston/57610849"
-  },
-  {
-   "company": "Lynx Recruitment Ltd",
-   "role": "AI/ML Research Consultant",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/ai-ml-research-consultant/57610754"
-  },
-  {
-   "company": "Netcom Online Learning",
-   "role": "Trainee - IT Support Engineer",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/trainee-it-support-engineer/57610681"
-  },
-  {
-   "company": "Netcom Online Learning",
-   "role": "Trainee IT Support Engineer",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/trainee-it-support-engineer/57610680"
-  },
-  {
-   "company": "Netcom Online Learning",
-   "role": "IT Support Engineer: Assistant",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/it-support-engineer-assistant/57610677"
-  },
-  {
-   "company": "Netcom Online Learning",
-   "role": "IT Support Engineer - Assistant",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/it-support-engineer-assistant/57610676"
-  },
-  {
-   "company": "Global Relay",
-   "role": "L1 Technical Support Specialist (SMB)",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://job-boards.greenhouse.io/globalrelay/jobs/6013903004"
-  },
-  {
-   "company": "xyz-reality",
-   "role": "AI Harness Engineer",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://jobs.ashbyhq.com/xyz-reality/44f01104-04e5-47dc-bb1f-67f0b1d558d1"
-  },
-  {
-   "company": "Yapily",
-   "role": "Front End Developer",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://apply.workable.com/j/1D1B6D8202/apply"
   }
  ],
  "applications": [
@@ -1084,6 +1090,86 @@
    "type": "email",
    "status": "sent",
    "link": ""
+  },
+  {
+   "company": "Snowflake",
+   "role": "Solution Engineer - FSI Emerging Enterprise",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/snowflake/6877b410-c32b-4a89-b6ee-2807040c280d"
+  },
+  {
+   "company": "Harvey",
+   "role": "Technical CX Specialist, EMEA",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/harvey/cbb288f0-8eb6-44dd-a8d7-2b5de901e101"
+  },
+  {
+   "company": "GitLab",
+   "role": "Data Scientist, Enterprise Analytics",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002"
+  },
+  {
+   "company": "Stripe",
+   "role": "Full Stack Engineer, Money Movement",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/stripe/jobs/8226261"
+  },
+  {
+   "company": "Figma",
+   "role": "Solutions Consultant, SMB (London, United Kingdom)",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/figma/jobs/6236341004"
+  },
+  {
+   "company": "Monzo",
+   "role": "TechOps Platform Specialist",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/monzo/jobs/8260843"
+  },
+  {
+   "company": "Okta",
+   "role": "Solutions Engineer, Auth0",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/okta/jobs/8446246"
+  },
+  {
+   "company": "Supabase",
+   "role": "Database Support Engineer (EMEA)",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96"
+  },
+  {
+   "company": "Faculty",
+   "role": "Data Engineer",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a"
+  },
+  {
+   "company": "Vercel",
+   "role": "Forward-Deployed Engineer",
+   "date": "2026-12-08",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/vercel/jobs/5778418004"
   },
   {
    "company": "Aon",
@@ -33431,6 +33517,6 @@
   }
  ],
  "email_stats_updated": "2026-12-08T11:01:35.673493+00:00",
- "updated": "2026-12-08T11:01:37+00:00",
- "updated_at": "2026-12-08T11:01:37+00:00"
+ "updated": "2026-12-08T11:12:13+00:00",
+ "updated_at": "2026-12-08T11:12:13+00:00"
 }
