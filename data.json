@@ -4,7 +4,7 @@
  "email": 558,
  "linkedin": 384,
  "bounced_emails": 23,
- "confirmations": 2749,
+ "confirmations": 2750,
  "rejections": 980,
  "positives": [
   {
@@ -33516,7 +33516,7 @@
    "link": ""
   }
  ],
- "email_stats_updated": "2026-12-15T11:58:27.992643+00:00",
- "updated": "2026-12-15T11:58:29+00:00",
- "updated_at": "2026-12-15T11:58:29+00:00"
+ "email_stats_updated": "2026-12-15T12:18:52.654541+00:00",
+ "updated": "2026-12-15T12:18:54+00:00",
+ "updated_at": "2026-12-15T12:18:54+00:00"
 }
