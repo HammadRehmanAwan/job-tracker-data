@@ -1,6 +1,6 @@
 {
- "total": 4073,
- "portal": 3131,
+ "total": 4076,
+ "portal": 3134,
  "email": 558,
  "linkedin": 384,
  "bounced_emails": 23,
@@ -636,9 +636,39 @@
    "portal": 3,
    "email": 0,
    "linkedin": 0
+  },
+  {
+   "date": "2026-12-19",
+   "portal": 3,
+   "email": 0,
+   "linkedin": 0
   }
  ],
  "recent": [
+  {
+   "company": "Elastic",
+   "role": "Software Engineer II - Kibana Platform Security",
+   "date": "2026-12-19",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.elastic.co/jobs?gh_jid=8501891"
+  },
+  {
+   "company": "Reddit",
+   "role": "Learning Architect, AI Readiness",
+   "date": "2026-12-19",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/reddit/jobs/8495460"
+  },
+  {
+   "company": "Experian",
+   "role": "Software Engineer - .NET",
+   "date": "2026-12-19",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.smartrecruiters.com/Experian/744000167862060"
+  },
   {
    "company": "GitLab",
    "role": "Associate Backend Engineer",
@@ -934,30 +964,6 @@
    "type": "portal",
    "status": "submitted",
    "link": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8960471002"
-  },
-  {
-   "company": "sourcedev",
-   "role": "Site Reliability Engineer ",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://jobs.ashbyhq.com/sourcedev/f93414ad-4596-4f96-bd1d-e49ff9c9d482"
-  },
-  {
-   "company": "ecosio",
-   "role": "Full Stack Developer - Java & React (f/m/d)",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://job-boards.greenhouse.io/ecosio/jobs/4846495101"
-  },
-  {
-   "company": "Adecco ",
-   "role": "Service Desk Analyst",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/service-desk-analyst/57610501"
   }
  ],
  "applications": [
@@ -1096,6 +1102,30 @@
    "type": "email",
    "status": "sent",
    "link": ""
+  },
+  {
+   "company": "Elastic",
+   "role": "Software Engineer II - Kibana Platform Security",
+   "date": "2026-12-19",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.elastic.co/jobs?gh_jid=8501891"
+  },
+  {
+   "company": "Reddit",
+   "role": "Learning Architect, AI Readiness",
+   "date": "2026-12-19",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/reddit/jobs/8495460"
+  },
+  {
+   "company": "Experian",
+   "role": "Software Engineer - .NET",
+   "date": "2026-12-19",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.smartrecruiters.com/Experian/744000167862060"
   },
   {
    "company": "GitLab",
@@ -33547,6 +33577,6 @@
   }
  ],
  "email_stats_updated": "2026-12-19T10:31:36.525024+00:00",
- "updated": "2026-12-19T10:31:38+00:00",
- "updated_at": "2026-12-19T10:31:38+00:00"
+ "updated": "2026-12-19T10:41:43+00:00",
+ "updated_at": "2026-12-19T10:41:43+00:00"
 }
