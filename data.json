@@ -1,6 +1,6 @@
 {
- "total": 4076,
- "portal": 3134,
+ "total": 4077,
+ "portal": 3135,
  "email": 558,
  "linkedin": 384,
  "bounced_emails": 23,
@@ -642,9 +642,23 @@
    "portal": 3,
    "email": 0,
    "linkedin": 0
+  },
+  {
+   "date": "2026-12-23",
+   "portal": 1,
+   "email": 0,
+   "linkedin": 0
   }
  ],
  "recent": [
+  {
+   "company": "The Trade Desk",
+   "role": "Software Engineer II, API / AI",
+   "date": "2026-12-23",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332999007"
+  },
   {
    "company": "Elastic",
    "role": "Software Engineer II - Kibana Platform Security",
@@ -956,14 +970,6 @@
    "type": "portal",
    "status": "submitted",
    "link": "https://www.reed.co.uk/jobs/service-desk-analyst/57602475"
-  },
-  {
-   "company": "quberesearchandtechnologies",
-   "role": "Network SRE - Cloud",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8960471002"
   }
  ],
  "applications": [
@@ -1102,6 +1108,14 @@
    "type": "email",
    "status": "sent",
    "link": ""
+  },
+  {
+   "company": "The Trade Desk",
+   "role": "Software Engineer II, API / AI",
+   "date": "2026-12-23",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332999007"
   },
   {
    "company": "Elastic",
@@ -33577,6 +33591,6 @@
   }
  ],
  "email_stats_updated": "2026-12-23T10:34:26.713819+00:00",
- "updated": "2026-12-23T10:34:28+00:00",
- "updated_at": "2026-12-23T10:34:28+00:00"
+ "updated": "2026-12-23T10:38:16+00:00",
+ "updated_at": "2026-12-23T10:38:16+00:00"
 }
