@@ -1,6 +1,6 @@
 {
- "total": 4077,
- "portal": 3135,
+ "total": 4078,
+ "portal": 3136,
  "email": 558,
  "linkedin": 384,
  "bounced_emails": 23,
@@ -648,9 +648,23 @@
    "portal": 1,
    "email": 0,
    "linkedin": 0
+  },
+  {
+   "date": "2026-12-31",
+   "portal": 1,
+   "email": 0,
+   "linkedin": 0
   }
  ],
  "recent": [
+  {
+   "company": "Experian",
+   "role": "Mid Level Software Engineer - .NET, AWS",
+   "date": "2026-12-31",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.smartrecruiters.com/Experian/744000169393019"
+  },
   {
    "company": "The Trade Desk",
    "role": "Software Engineer II, API / AI",
@@ -962,14 +976,6 @@
    "type": "portal",
    "status": "submitted",
    "link": "https://www.reed.co.uk/jobs/it-support-specialist/57606990"
-  },
-  {
-   "company": "Hays Specialist Recruitment Limited",
-   "role": "Service Desk Analyst",
-   "date": "2026-11-25",
-   "type": "portal",
-   "status": "submitted",
-   "link": "https://www.reed.co.uk/jobs/service-desk-analyst/57602475"
   }
  ],
  "applications": [
@@ -1108,6 +1114,14 @@
    "type": "email",
    "status": "sent",
    "link": ""
+  },
+  {
+   "company": "Experian",
+   "role": "Mid Level Software Engineer - .NET, AWS",
+   "date": "2026-12-31",
+   "type": "portal",
+   "status": "submitted",
+   "link": "https://jobs.smartrecruiters.com/Experian/744000169393019"
   },
   {
    "company": "The Trade Desk",
@@ -33591,6 +33605,6 @@
   }
  ],
  "email_stats_updated": "2026-12-31T10:29:48.243261+00:00",
- "updated": "2026-12-31T10:29:49+00:00",
- "updated_at": "2026-12-31T10:29:49+00:00"
+ "updated": "2026-12-31T10:33:47+00:00",
+ "updated_at": "2026-12-31T10:33:47+00:00"
 }
